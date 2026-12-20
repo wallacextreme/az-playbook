@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="AZ-PLAYBOOK">
+  <rect width="128" height="128" rx="26" fill="#111318"/>
+  <rect x="8" y="8" width="112" height="112" rx="20" fill="none" stroke="#F97316" stroke-width="4" stroke-opacity="0.65"/>
+  <path d="M26 88L46 36h12l20 52H65l-3.8-11H42.8L39 88H26zm20.2-21h11.6L52 50.2 46.2 67z" fill="#F97316"/>
+  <path d="M72 47V36h32v9.8L85.4 77H104v11H71v-9.8l18.6-31.2H72z" fill="#F8FAFC"/>
+  <rect x="26" y="96" width="78" height="7" rx="3.5" fill="#10B981"/>
+</svg>
